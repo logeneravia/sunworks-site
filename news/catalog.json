@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "The lights are on. So is the cider",
+    "url": "/news/the-lights-are-on-so-is-the-cider/",
+    "image": "/assets/newsletters/the-lights-are-on-so-is-the-cider.jpg",
+    "alt": "Picture from the letter “The lights are on. So is the cider”",
+    "excerpt": [
+      "On my way home last night, after a day spent wrestling an internet and network failure at the shop (it took me the whole day to fix), I noticed how happy the Christmas lights made me feel. As I drove down the streets I could see that Red Deerians have started to light up their houses and trees. The lights and colours bring on a warm, peaceful feeling of caring, giving and holiday spirit that I wish we had all year long. Peace on earth would be amazing, and it's certainly something we should wish for in 2027.",
+      "And not a minute too soon. At the store we've been wondering where the Christmas shoppers are. They haven't been coming in yet, and Sunworks has honestly never been so full of wonderful things as it is right now. Even yesterday we unpacked items we've never carried before: really fun things that are great for small gifts, stockings or a housewarming. AND... yesterday the rest of the Gluggle Jugs came in. 25 different colours, direct from the UK. We are super excited about that."
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "title": "Come and let us appreciate you",
+    "url": "/news/come-and-let-us-appreciate-you/",
+    "image": "/assets/newsletters/clouds-and-jewelry.jpg",
+    "alt": "ARZ Steel necklaces and bracelets on a black cloud-shaped display at Sunworks",
+    "excerpt": [
+      "You make Sunworks much more than a shop. You bring the conversations, the laughter and the reasons we love coming to work every day. This Friday evening, we’d like to say thank you.",
+      "Join us for baking, hot olives wine and cheese, apple cider, and giggle water, a little holiday cheer and an unhurried wander through the shop. Bring a sister, bring a friend, or come on your own—everyone is welcome."
+    ]
+  },
+  {
     "date": "2026-11-21",
     "title": "A little time with the walls",
     "url": "/news/a-little-time-with-the-walls/",
@@ -149,16 +171,5 @@
     "date": "2020-06-30",
     "title": "It's Canada/Market Day!",
     "url": "https://ywznsrxqtgjomqufwwra.supabase.co/storage/v1/object/public/newsletter-archive/20200630-it-s-canada-market-day.html"
-  },
-  {
-    "date": "2026-11-25",
-    "title": "Come and let us appreciate you",
-    "url": "/news/come-and-let-us-appreciate-you/",
-    "image": "/assets/newsletters/clouds-and-jewelry.jpg",
-    "alt": "ARZ Steel necklaces and bracelets on a black cloud-shaped display at Sunworks",
-    "excerpt": [
-      "You make Sunworks much more than a shop. You bring the conversations, the laughter and the reasons we love coming to work every day. This Friday evening, we’d like to say thank you.",
-      "Join us for baking, hot olives wine and cheese, apple cider, and giggle water, a little holiday cheer and an unhurried wander through the shop. Bring a sister, bring a friend, or come on your own—everyone is welcome."
-    ]
   }
 ]
